@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dingari Sriram | Full Stack Developer Portfolio</title>
+    <meta name="description" content="Portfolio of Dingari Sriram - B.Tech Computer Science Engineer specializing in Full Stack Development, AI, and Machine Learning. Ready for Affordmed Technologies Hiring.">
+    
+    <!-- Google Fonts & FontAwesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Animated Canvas Background -->
+    <canvas id="particleCanvas"></canvas>
+    
+    <!-- Custom Interactive Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-dot"></div>
+
+    <!-- Top Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">&lt;SRIRAM /&gt;</a>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link-item">About</a></li>
+                <li><a href="#skills" class="nav-link-item">Skills</a></li>
+                <li><a href="#projects" class="nav-link-item">Projects</a></li>
+                <li><a href="#experience" class="nav-link-item">Experience</a></li>
+                <li><a href="#profiles" class="nav-link-item">Metrics</a></li>
+                <li><a href="#contact" class="nav-btn-primary">Hire Me</a></li>
+            </ul>
+            <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+        </div>
+    </nav>
+
+    <!-- 1. Hero Section -->
+    <header class="hero-section" id="hero">
+        <div class="hero-content">
+            <div class="badge-recruiter"><span>🚀 Open to Opportunities: Full Stack / Software Engineer</span></div>
+            <h1 class="hero-title">Hi, I am <span class="text-gradient">Dingari Sriram</span></h1>
+            <h2 class="hero-subtitle">I build <span class="typing-text"></span></h2>
+            <p class="hero-description">
+                Computer Science Undergraduate specializing in AI/ML & Full Stack Web Architectures. Engineering scalable web solutions with bulletproof logic.
+            </p>
+            
+            <div class="hero-ctas">
+                <a href="#projects" class="btn-primary"><i class="fas fa-code"></i> View Engineering Projects</a>
+                <a href="#resume" class="btn-secondary"><i class="fas fa-arrow-down"></i> Download Resume</a>
+            </div>
+
+            <div class="hero-socials">
+                <a href="https://github.com/2303A52106" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/sriram-dingari-135aa2340/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://leetcode.com/u/5hDrhQ5vrS/" target="_blank" aria-label="LeetCode"><i class="code-icon">LC</i></a>
+                <a href="https://www.hackerrank.com/profile/sriram_7718" target="_blank" aria-label="HackerRank"><i class="fab fa-hackerrank"></i></a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- 2. Career Objective & About Me -->
+        <section id="about" class="section card-glass reveal">
+            <div class="section-header">
+                <span class="section-tag">01 / Profile</span>
+                <h2 class="section-title">Career Objective & About Me</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        Motivated and detail-oriented B.Tech Computer Science Engineering undergraduate specializing in Artificial Intelligence and Machine Learning. I am highly focused on applying structural programming, core data analysis frameworks, and clean algorithm designs to solve real-world industry bottlenecks.
+                    </p>
+                    <blockquote>
+                        "Eager to contribute to innovative projects, enhance real-world experience, and grow into a skilled full stack & AI/ML professional while delivering clear engineering metrics."
+                    </blockquote>
+                </div>
+                <div class="quick-facts">
+                    <div class="fact-tile">
+                        <span class="fact-label">Location</span>
+                        <span class="fact-value">Bhupalpally, Telangana, India</span>
+                    </div>
+                    <div class="fact-tile">
+                        <span class="fact-label">Email</span>
+                        <span class="fact-value"><a href="mailto:sriram.7718@gmail.com">sriram.7718@gmail.com</a></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Education Section -->
+        <section id="education" class="section reveal">
+            <div class="section-header">
+                <span class="section-tag">02 / Foundations</span>
+                <h2 class="section-title">Education</h2>
+            </div>
+            <div class="timeline-container">
+                <div class="timeline-card card-glass">
+                    <div class="timeline-header">
+                        <h3>Bachelor of Technology in Computer Science (AI & ML)</h3>
+                        <span class="timeline-date">2023 — 2027</span>
+                    </div>
+                    <p class="institution-name">SR University, Hanumakonda, India</p>
+                    <div class="academic-performance">
+                        <div class="metric-circle">
+                            <span class="metric-num">8.1</span>
+                            <span class="metric-denom">/ 10 CGPA</span>
+                        </div>
+                        <p class="metric-desc">Strong baseline academic performance with deep emphasis on Core CS modules, Advanced Data Structures, Analytics, and Deep Learning Pipelines.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Technical Skills Section -->
+        <section id="skills" class="section reveal">
+            <div class="section-header">
+                <span class="section-tag">03 / Competencies</span>
+                <h2 class="section-title">Technical Capabilities</h2>
+            </div>
+            <div class="skills-grid">
+                
+                <div class="skill-category card-glass">
+                    <h3><i class="fas fa-terminal"></i> Core Languages</h3>
+                    <div class="skill-items">
+                        <div class="skill-tag">Java</div>
+                        <div class="skill-tag">Python</div>
+                        <div class="skill-tag">SQL</div>
+                        <div class="skill-tag">JavaScript</div>
+                    </div>
+                </div>
+
+                <div class="skill-category card-glass">
+                    <h3><i class="fas fa-laptop-code"></i> Frontend Architecture</h3>
+                    <div class="skill-items">
+                        <div class="skill-tag">HTML5</div>
+                        <div class="skill-tag">CSS3</div>
+                        <div class="skill-tag">Responsive Engineering</div>
+                    </div>
+                </div>
+
+                <div class="skill-category card-glass">
+                    <h3><i class="fas fa-server"></i> Backend & Infra (Learning)</h3>
+                    <div class="skill-items">
+                        <div class="skill-tag">Node.js</div>
+                        <div class="skill-tag">Git / GitHub</div>
+                        <div class="skill-tag">VS Code Workflow</div>
+                    </div>
+                </div>
+
+                <div class="skill-category card-glass">
+                    <h3><i class="fas fa-layer-group"></i> CS Core Fundamentals</h3>
+                    <div class="skill-items">
+                        <div class="skill-tag">Data Structures & Algorithms</div>
+                        <div class="skill-tag">OOPs Paradigm</div>
+                        <div class="skill-tag">DBMS Concepts</div>
+                        <div class="skill-tag">Operating Systems</div>
+                        <div class="skill-tag">Software Engineering</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Featured Projects Section -->
+        <section id="projects" class="section reveal">
+            <div class="section-header">
+                <span class="section-tag">04 / Code In Action</span>
+                <h2 class="section-title">Featured Projects</h2>
+            </div>
+            <div class="projects-grid">
+
+                <!-- Project 1 -->
+                <div class="project-card card-glass">
+                    <div class="project-accent"></div>
+                    <div class="project-body">
+                        <div class="project-meta">
+                            <span class="project-year">March 2025</span>
+                            <div class="project-links">
+                                <a href="https://github.com/2303A52106" target="_blank"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">Fake Currency Detection System via XAI</h3>
+                        <p class="project-text">
+                            Engineered a highly sophisticated counterfeit currency identification vector leveraging Advanced Machine Learning models. Integrated advanced Explainable AI (XAI) transparent interfaces to ensure logical audit trails.
+                        </p>
+                        <div class="project-impact">
+                            <div class="impact-stat">
+                                <span class="impact-value">LIME / SHAP</span>
+                                <span class="impact-label">Used for Interpretable Predictions</span>
+                            </div>
+                        </div>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Machine Learning</span>
+                            <span>XAI</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card card-glass">
+                    <div class="project-accent"></div>
+                    <div class="project-body">
+                        <div class="project-meta">
+                            <span class="project-year">July 2023</span>
+                            <div class="project-links">
+                                <a href="https://github.com/2303A52106" target="_blank"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">IoT Anti-Sleep Eye Blinking Sensor</h3>
+                        <p class="project-text">
+                            Designed and deployed an integrated embedded hardware micro-system engineered to actively track student/driver exhaustion levels via ocular telemetry. Reduced false positives significantly under edge lighting criteria.
+                        </p>
+                        <div class="project-impact">
+                            <div class="impact-stat">
+                                <span class="impact-value">3rd Place</span>
+                                <span class="impact-label">Project Expo 2023 Winner</span>
+                            </div>
+                        </div>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>IoT Integration</span>
+                            <span>Sensors</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 6. Professional Experience Section -->
+        <section id="experience" class="section reveal">
+            <div class="section-header">
+                <span class="section-tag">05 / Experience</span>
+                <h2 class="section-title">Industry Exposure</h2>
+            </div>
+            <div class="experience-wrapper">
+                <div class="experience-card card-glass">
+                    <div class="exp-header">
+                        <div class="exp-company">
+                            <h3>AI/ML Virtual Intern</h3>
+                            <p class="company-name">Eduskills</p>
+                        </div>
+                        <span class="exp-duration">July 2023 — September 2023</span>
+                    </div>
+                    <ul class="exp-bullets">
+                        <li>Architected programmatic machine learning validation sets, pushing model prediction accuracy upwards by <strong>20%</strong> metrics.</li>
+                        <li>Infused object-oriented programming concepts into production model pipelines, successfully cutting overall runtime latency by <strong>15%</strong>.</li>
+                        <li>Maintained clean documentation parameters in sync with standard clean code software engineering protocols.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7 & 8. Certifications & Achievements -->
+        <section id="honors" class="section grid-2 reveal">
+            <div class="honors-block">
+                <div class="section-header">
+                    <span class="section-tag">06 / Credentials</span>
+                    <h2 class="section-title">Certifications</h2>
+                </div>
+                <div class="credentials-list">
+                    <div class="credential-item card-glass">
+                        <i class="fab fa-windows cred-icon"></i>
+                        <div>
+                            <h4>Microsoft Certified: Azure AI Fundamentals</h4>
+                            <p>Verification of scalable cloud-based artificial intelligence execution paradigms.</p>
+                        </div>
+                    </div>
+                    <div class="credential-item card-glass">
+                        <i class="fab fa-aws cred-icon"></i>
+                        <div>
+                            <h4>AWS Academy Graduate: Cloud Developing</h4>
+                            <p>Validation of operational cloud engineering pipelines and computing systems.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="honors-block">
+                <div class="section-header">
+                    <span class="section-tag">07 / Validation</span>
+                    <h2 class="section-title">Key Benchmarks</h2>
+                </div>
+                <div class="achievements-grid">
+                    <div class="achievement-box card-glass">
+                        <span class="ach-number">03rd</span>
+                        <p>Place Secure Rank at Project Expo 2023 Event</p>
+                    </div>
+                    <div class="achievement-box card-glass">
+                        <span class="ach-number">Active</span>
+                        <p>Competitive Coding Lifecycle Tracker</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9 & 10. Recruiter Metrics & Platforms Dashboard -->
+        <section id="profiles" class="section reveal">
+            <div class="section-header">
+                <span class="section-tag">08 / Live Performance</span>
+                <h2 class="section-title">Coding Verification Hub</h2>
+            </div>
+            
+            <div class="metrics-strip">
+                <div class="metric-card card-glass">
+                    <span class="counter-val" data-target="30">0</span><span class="suffix">%</span>
+                    <p>IoT System Alert Optimization</p>
+                </div>
+                <div class="metric-card card-glass">
+                    <span class="counter-val" data-target="20">0</span><span class="suffix">%</span>
+                    <p>ML Accuracy Upgrade Iteration</p>
+                </div>
+                <div class="metric-card card-glass">
+                    <span class="counter-val" data-target="15">0</span><span class="suffix">%</span>
+                    <p>Execution Pipeline Latency Reduction</p>
+                </div>
+            </div>
+
+            <div class="profiles-grid">
+                <a href="https://leetcode.com/u/5hDrhQ5vrS/" target="_blank" class="profile-card card-glass leetcode">
+                    <div class="profile-meta">
+                        <span class="platform-name">LeetCode Core</span>
+                        <i class="fas fa-external-link-alt"></i>
+                    </div>
+                    <p class="profile-status">Consistent Algorithmic Problem Solving Practice</p>
+                    <span class="profile-action">Analyze Profile &rarr;</span>
+                </a>
+
+                <a href="https://www.hackerrank.com/profile/sriram_7718" target="_blank" class="profile-card card-glass hackerrank">
+                    <div class="profile-meta">
+                        <span class="platform-name">HackerRank Platform</span>
+                        <i class="fas fa-external-link-alt"></i>
+                    </div>
+                    <p class="profile-status">Verified Core Fundamentals Competency Track</p>
+                    <span class="profile-action">Verify Skill Badges &rarr;</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- 12. Resume Section -->
+        <section id="resume" class="section card-glass resume-download-box reveal">
+            <div class="resume-cta-content">
+                <h2>Looking for a fast, verifiable overview?</h2>
+                <p>Download my comprehensive standard resume engineered explicitly to clear corporate Applicant Tracking Systems (ATS).</p>
+            </div>
+            <!-- Embedded inline fallback or absolute file connection link -->
+            <a href="mailto:sriram.7718@gmail.com?subject=Resume%20Request%20-%20Affordmed" class="btn-primary-large"><i class="fas fa-file-download"></i> Download Compiled ATS Resume</a>
+        </section>
+
+        <!-- 13. Contact Section -->
+        <section id="contact" class="section reveal">
+            <div class="section-header">
+                <span class="section-tag">09 / Pipeline</span>
+                <h2 class="section-title">Get In Touch</h2>
+            </div>
+            <div class="contact-card card-glass">
+                <div class="contact-info">
+                    <h3>Let's collaborate on production software solutions</h3>
+                    <p>My communication stack is open for technical interviews, technical assessment distributions, and alignment screenings.</p>
+                    <div class="info-links">
+                        <a href="mailto:sriram.7718@gmail.com"><i class="fas fa-envelope"></i> sriram.7718@gmail.com</a>
+                        <a href="https://www.linkedin.com/in/sriram-dingari-135aa2340/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn Gateway Portal</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 14. Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2026 Dingari Sriram. Engineered using raw semantic assets.</p>
+            <p class="footer-subtext">Tailored for the 2026 Batch Full Stack Developer Evaluation Track.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
